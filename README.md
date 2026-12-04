@@ -8,3 +8,5 @@ The ten most-watched pickleball lessons uploaded Oct 1 – Dec 4, 2026, summaris
 - 觀看數 2026/12/4 13:54（台灣時間）擷取；重點整理自各影片字幕。
 
 Edited by Coach Ninja · NinjaPB Performance Academy · https://ninjapb.vercel.app/
+
+Live: https://video-review.vercel.app（英文版 `?lang=en`）
